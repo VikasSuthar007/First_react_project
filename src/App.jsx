@@ -1,5 +1,17 @@
+import Header from "./Header.jsx";
+import Content from "./MainContent.jsx";
+import Footer from "./Footer.jsx";
+
 function App() {
-  return <h1>This is to test the first component!!!</h1>;
+  return (
+    <>
+      <div className="Container">
+        <Header />
+        <Content />
+        <Footer />
+      </div>
+    </>
+  );
 }
 
 export default App;
